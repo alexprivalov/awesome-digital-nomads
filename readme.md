@@ -133,6 +133,7 @@ Maintained by the team behind [IndepAI](https://indepai.app), the financial-inde
 - [Ubigi](https://www.ubigi.com/) - eSIM data provider for phones, tablets, and laptops, run by telecom operator Transatel.
 - [eSIMdb](https://esimdb.com/) - Independent comparison database indexing travel eSIM plans from 170+ providers by price, data, and coverage.
 - [PikaSim](https://pikasim.com/) - Travel eSIM sold with no account, name, or ID, covering 190+ countries and accepting card or cryptocurrency payment.
+- [SimBank](https://www.simbank.com/?utm_source=github&utm_medium=awesome&utm_campaign=esim_feed) - Travel eSIM with SMS/voice number plans, plus crypto (USDC/USDT/XMR/ZEC) and card checkout.
 - [YohoMobile](https://www.yohomobile.com/) - Travel eSIM with prepaid data plans for 200+ countries, including multi-country and build-your-own options.
 - [WiFi Map](https://www.wifimap.io/) - Crowdsourced app for finding free WiFi hotspots worldwide, with travel eSIM data as an add-on.
 - [Instabridge](https://instabridge.com/) - WiFi finder with millions of shared hotspots plus eSIM data for 190+ countries.
